@@ -56,7 +56,20 @@ int     // Inteiro de 32 bits
 long    // Inteiro de 64 bits
 float   // Ponto flutuante de 32 bits
 double  // Ponto flutuante de 64 bits
-String  // Conjunto de characteres (palavras). Não é um tipo primitivo e sim uma Classe default do Java!
+String  // Conjunto de characteres (palavras). 
+// Não é um tipo primitivo e sim uma Classe default do Java!
 ```
+
+### Operações aritméticas
+```java
+int adicao = 1 + 2; // resultado 3
+int subtracao = 10 - 2; // resultado 8
+int multiplicacao = 10 * 3; // resultado 30
+int divisao = 30 / 3; // resultado 10
+int resto = 30 % 4;  // resultado 2
+```
+
+
+### Operações lógicas
 
 
