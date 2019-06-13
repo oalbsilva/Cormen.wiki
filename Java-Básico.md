@@ -28,7 +28,7 @@ public class Carro {
 
 ### O que são Métodos?
 
-São comportamentos de um objeto.
+São comportamentos de um objeto. Podem ou não retornar valores. E podem receber N argumentos (parâmetros).
 
 ```java
 public void liga(){
@@ -38,8 +38,25 @@ public void liga(){
 public boolean estaEmMovimento(){
    return valocidadeAtual > 0;   
 } 
+
+public void pinta(String novaCor){
+   cor = novaCor;  
+} 
 ```
+### Tipos de dados
 
+Usado para definir o tipo do atributo;
+Usado para definir o tipo do retorno de um método;
+Usado para definir o tipo dos argumentos de um método;
 
+```java
+boolean // pode ser true ou false
+char    // Character (Letra). 'A', 'B', 'Z', '0'
+int     // Inteiro de 32 bits
+long    // Inteiro de 64 bits
+float   // Ponto flutuante de 32 bits
+double  // Ponto flutuante de 64 bits
+String  // Conjunto de characteres (palavras). Não é um tipo primitivo e sim uma Classe default do Java!
+```
 
 
