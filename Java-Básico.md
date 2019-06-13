@@ -59,7 +59,6 @@ double  // Ponto flutuante de 64 bits
 String  // Conjunto de characteres (palavras). 
 // Não é um tipo primitivo e sim uma Classe default do Java!
 ```
-
 ### Operações aritméticas
 ```java
 int adicao = 1 + 2; // resultado 3
@@ -68,8 +67,13 @@ int multiplicacao = 10 * 3; // resultado 30
 int divisao = 30 / 3; // resultado 10
 int resto = 30 % 4;  // resultado 2
 ```
-
-
 ### Operações lógicas
-
+```java
+boolean igual = 1 == 1; // resultado true
+boolean diferente = 1 != 1; // resultado false
+boolean maior = 10 > 2; // resultado true;
+boolean menor = 2 < 10; // resultado true;
+boolean maiorOuIgual = 10 >= 21; // resultado false;
+boolean menorOuIgual = 10 <= 10; // resultado true;
+```
 
