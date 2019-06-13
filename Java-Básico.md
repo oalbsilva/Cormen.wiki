@@ -2,7 +2,7 @@
 É uma descrição/template/esqueleto que define características (atributos) e comportamentos (métodos) de um Objeto.
 
 ```java
-public class Personagem {
+public class Carro {
    // code
 }
 ```
@@ -10,18 +10,19 @@ public class Personagem {
 Objeto é instância, ou exemplo, de uma Classe. É possível criar milhares de Objetos dado uma classe.
 
 ```java
-Personagem personagem = new Personagem();
+Carro carro = new Carro();
+Carro outroCarro = new Carro();
 ```
 ### O que são atributos?
 
 São características de um Objeto.
 
 ```java
-public class Personagem {
-   private String nome;
-   private String vocacao;
-   private int magicLevel;
-   private int level;
+public class Carro {
+   private String modelo;
+   private String cor;
+   private boolean ligado;
+   private double velocidadeAtual;
 }
 ```
 
@@ -30,11 +31,15 @@ public class Personagem {
 São comportamentos de um objeto.
 
 ```java
-public int curar(){
-   int totalCurado = (level*0.2)+(magicLevel*7.95)+51;
-   return totalCurado;
+public void liga(){
+   ligado = true;
 }
+
+public boolean estaEmMovimento(){
+   return valocidadeAtual > 0;   
+} 
 ```
+
 
 
 
