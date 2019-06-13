@@ -86,3 +86,13 @@ boolean maiorOuIgual = 10 >= 21; // resultado false;
 boolean menorOuIgual = 10 <= 10; // resultado true;
 ```
 
+### Estruturas de decisão
+
+#### if
+A estrutura de decisão if é utilizada para impor uma ou mais condições que deverão ser verdadeiras para a execução de um bloco de código.
+```java
+boolean condicao = 10 != 20;
+if(condicao){
+    // code
+}
+```
