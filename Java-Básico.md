@@ -67,6 +67,15 @@ int multiplicacao = 10 * 3; // resultado 30
 int divisao = 30 / 3; // resultado 10
 int resto = 30 % 4;  // resultado 2
 ```
+Algumas dicas:
+```java
+int x = 0;
+x++; // é a mesma operação que x = x + 1;
+
+int y = 10;
+y--; // é a mesma operação que y = y - 1;
+```
+
 ### Operações lógicas
 ```java
 boolean igual = 1 == 1; // resultado true
